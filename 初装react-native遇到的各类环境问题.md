@@ -1,6 +1,6 @@
 ####问题一：node及npm版本问题
 
-建议同学们把node版本安装/升级到4.0以上的版本，npm至少要3.3以上的版本，如果你都安装目前最高的版本，应该是没有问题的；
+建议把node版本安装/升级到4.0以上的版本，npm至少要3.3以上的版本，如果你都安装目前最高的版本，应该是没有问题的；
 
 1、如何安装呢？  
 答：可以通过homebrew，下载最新版的node；
@@ -8,7 +8,7 @@
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
  
-2、我之前装过homebrew，为啥我uninstall卸载了旧版本(如v0.10.1)，重新下载还是这个版本 +_-!!？  
+2、我之前装过homebrew，为啥我uninstall卸载了旧版本(如v0.10.1)，重新下载还是这个版本？  
 答：homebrew有包缓存机制，执行 
 ```
 $ brew update # 更新 Homebrew 的信息 

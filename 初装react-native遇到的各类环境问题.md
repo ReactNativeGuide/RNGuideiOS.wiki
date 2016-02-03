@@ -1,4 +1,4 @@
-Q&A
+##Q&A
 
 ####0：node及npm版本问题
 
@@ -55,4 +55,4 @@ Ensure the following:
 
 URL: http://localhost:8081/componentIndex.ios.bundle?platform=ios
 ```
-A: 原来是个iOS9的适配问题,详见以前的blog[App Transport Security Support Aka Apps on iOS 9 Don't Work](http://blog.saick.net/blog/2015/06/25/app-transport-security-support-aka-apps-on-ios-9-dont-work/)
+A: 原来是个iOS9的适配问题,详见以前的blog: [App Transport Security Support Aka Apps on iOS 9 Don't Work](http://blog.saick.net/blog/2015/06/25/app-transport-security-support-aka-apps-on-ios-9-dont-work/)

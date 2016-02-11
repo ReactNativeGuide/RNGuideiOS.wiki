@@ -5,7 +5,7 @@ Welcome to the RNGuideiOS wiki!
 如果没有收获请与我联系<mailto:shjborage@gmail.com>或自行添加。
 
 ####TodoList:
-1. Objective-C与JavaScript通信原理, 要输出文档        `shjborage`
+1. `Objective-C` 与 `JavaScript` 通信原理, 要输出文档        `shjborage`
 
 ####Guides Todo:
 1. Debugging

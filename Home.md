@@ -8,5 +8,5 @@ Welcome to the RNGuideiOS wiki!
 1. `Objective-C` 与 `JavaScript` 通信原理, 要输出文档        `shjborage`
 
 ####Guides Todo:
-1. Debugging
+~~1. Debugging~~
 2. GestureResponderSystem

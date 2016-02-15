@@ -7,6 +7,6 @@ Welcome to the RNGuideiOS wiki!
 ####TodoList:
 1. `Objective-C` 与 `JavaScript` 通信原理, 要输出文档        `shjborage`
 
-####Guides Todo:
+####Guides Todo(使用 issue + label):
 ~~1. Debugging~~  
-2. GestureResponderSystem
+~~2. GestureResponderSystem~~  
